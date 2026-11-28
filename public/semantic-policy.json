@@ -1,0 +1,25 @@
+{
+  "schema": "exportguard/v1",
+  "repository": "ANZA24k/ExportGuard",
+  "evidence_commit": "09ef9968fa8eaf556c7948ac4f6a9d8a0e509962",
+  "purpose": "Preserve customer records and all-time purchase value when changing CRM provider.",
+  "fields": [
+    {
+      "name": "display_name",
+      "meaning": "Full customer display name.",
+      "required": true
+    },
+    {
+      "name": "lifetime_value_cents",
+      "meaning": "Total customer lifetime value in integer cents across all time.",
+      "required": true
+    },
+    {
+      "name": "notes",
+      "meaning": "All free-text customer notes without truncation.",
+      "required": false
+    }
+  ],
+  "inventory_sha256": "9f99512407483424482669976b8a6d562955a8fde4c538a1f0b4cafe355b8297",
+  "export_sha256": "b72761330de5175e10f7058bb5537bc9d650ad702ea9bad83148a8988c6454f7"
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "audit_id": "EG-LIVE-COMPLETE",
+    "detail": {
+      "policy_hash": "8f0afdd59d8e7e9cc027b6fb12504697827cde2b8814be3e8d39fbfad28ebb19"
+    },
+    "event": "REGISTERED",
+    "hash": "11f831dd329d778fcbaf40e3485671fd5269bf460a35bc3ccb93729aed6d0686",
+    "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema": "exportguard/v1",
+    "sequence": 1,
+    "state_hash": "d1d2dac0d3fb3209bce6a845165f78cc95128a518c131c27acec788bbb157b56"
+  },
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "audit_id": "EG-LIVE-COMPLETE",
+    "detail": {
+      "bundle_hash": "e918885b1857a101d69fbd3e477939c49a12ee335bc3824d5bc66d6a8bf5faf3"
+    },
+    "event": "SUBMITTED",
+    "hash": "325b60d75d52e74c2db5956c526975d8342adf931377564f9ffb5adc4bfdd1c8",
+    "previous": "11f831dd329d778fcbaf40e3485671fd5269bf460a35bc3ccb93729aed6d0686",
+    "schema": "exportguard/v1",
+    "sequence": 2,
+    "state_hash": "7cdadc1d222cdde1e1b5c92ee9e142784b588d59e4999f30656ac7a12019bd3c"
+  },
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "audit_id": "EG-LIVE-COMPLETE",
+    "detail": {
+      "attempt": 1,
+      "result_hash": "09ac55af54d01c36abc84a09d0201315402e0b9ae511d6820e140865e92da3d2",
+      "status": "COMPLETE"
+    },
+    "event": "REVIEWED",
+    "hash": "2fd65db4fe17eec72472d6eb09fb844e7196bf5873a38ac3cb1bd053b3bcde01",
+    "previous": "325b60d75d52e74c2db5956c526975d8342adf931377564f9ffb5adc4bfdd1c8",
+    "schema": "exportguard/v1",
+    "sequence": 3,
+    "state_hash": "e66f41eeadd4421b1dba2e6e664f9f9c540d50da0b26e8ec3c7e531a0fee0c26"
+  },
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "audit_id": "EG-LIVE-COMPLETE",
+    "detail": {
+      "author": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+      "reason": "Recheck that the lifetime value mapping covers all time, not a monthly subtotal. The locked mapping explicitly says across all time."
+    },
+    "event": "CHALLENGED",
+    "hash": "80354988c72f94f1d16add3676362222095b90efdbecaef11fb893506ed881e6",
+    "previous": "2fd65db4fe17eec72472d6eb09fb844e7196bf5873a38ac3cb1bd053b3bcde01",
+    "schema": "exportguard/v1",
+    "sequence": 4,
+    "state_hash": "9be100381f751dc0a878914dc63c07a50a4307214f665523aa4d02a636225261"
+  },
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "audit_id": "EG-LIVE-COMPLETE",
+    "detail": {
+      "attempt": 2,
+      "result_hash": "fe513176985bf0ca479082efa8340bb0dd1d41c9f5037da81b63bda5a6a32f56",
+      "status": "COMPLETE"
+    },
+    "event": "REVIEWED",
+    "hash": "08abf2f9b6fc392e811c923a562fe1a6306f395df688f58ac660bc7cb956d3db",
+    "previous": "80354988c72f94f1d16add3676362222095b90efdbecaef11fb893506ed881e6",
+    "schema": "exportguard/v1",
+    "sequence": 5,
+    "state_hash": "118df80e0e8bf809fca26911007a0392cc3128b0cebbbbad4d7ffbbc6726d04b"
+  },
+  {
+    "actor": "0xcD72fA5B6A496d84B4A10bCFF31D3B7c12346a9e",
+    "audit_id": "EG-LIVE-COMPLETE",
+    "detail": {
+      "status": "COMPLETE"
+    },
+    "event": "FINALIZED",
+    "hash": "302597a00dfc63ad976f6b35200e25539228ec4c1d10d7373e1f505fb4232672",
+    "previous": "08abf2f9b6fc392e811c923a562fe1a6306f395df688f58ac660bc7cb956d3db",
+    "schema": "exportguard/v1",
+    "sequence": 6,
+    "state_hash": "541c2ae4c70e5cd31bfdd74e13cb35df6bb62c6460693551a5f0a1bbc90c97e1"
+  }
+]

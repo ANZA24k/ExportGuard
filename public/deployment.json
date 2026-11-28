@@ -1,0 +1,17 @@
+{
+  "network": "GenLayer Studionet",
+  "chain_id": 61999,
+  "address": "0x3F6e57641De74166A66fd71Ad92796F076b8e4f9",
+  "status": "Live consensus verified: complete export and semantic-loss detection. Receipt commitments independently checked.",
+  "sample_audits": [
+    {
+      "id": "EG-LIVE-COMPLETE",
+      "status": "COMPLETE"
+    },
+    {
+      "id": "EG-LIVE-SEMANTIC",
+      "status": "INCOMPLETE"
+    }
+  ],
+  "deployment_transaction": "0xe605e52e6f3f1626f64f1231c044e10e3cd2520745bd34d1a259cfd92e3778b4"
+}

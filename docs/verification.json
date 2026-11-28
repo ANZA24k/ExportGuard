@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-11-28T01:13:35.620Z",
+  "network": "GenLayer Studionet",
+  "chain_id": 61999,
+  "contract": "0x3F6e57641De74166A66fd71Ad92796F076b8e4f9",
+  "source_sha256": "36597fd4a78c09cf4de96d0c7db1de5f115e8f037725ab6d2ec07cbbd86742a5",
+  "deployed_source_matches": true,
+  "finalized_reads": true,
+  "records": [
+    {
+      "id": "EG-LIVE-COMPLETE",
+      "status": "COMPLETE",
+      "phase": "FINALIZED",
+      "head": "302597a00dfc63ad976f6b35200e25539228ec4c1d10d7373e1f505fb4232672",
+      "receipts": 6,
+      "attempts": 2
+    },
+    {
+      "id": "EG-LIVE-SEMANTIC",
+      "status": "INCOMPLETE",
+      "phase": "REVIEWED",
+      "head": "a80bdd8bc4860dc1bf038d02c3ce2eff5ce0be39c2a450c5658336390a530506",
+      "receipts": 3,
+      "attempts": 1
+    }
+  ]
+}
